@@ -1,0 +1,6 @@
+{
+  "name": "Color Calendar",
+  "description": "A simple colorful calendar app that lets you double-tap any day to add an event with customized colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
